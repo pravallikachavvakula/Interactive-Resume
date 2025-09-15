@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshmi Pravallika Chavvakula- Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Theme Switcher -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-text">
+                    <h1>LAKSHMI PRAVALLIKA Chavvakula</h1>
+                    <p class="title">Data Science & AI Enthusiast</p>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#education" class="nav-link">Education</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#projects" class="nav-link">Projects</a></li>
+                        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                        <li><a href="#interests" class="nav-link">Interests</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <p id="dynamic-greeting">Hello!</p>
+                    <p>I am a passionate <strong>technologist</strong> exploring the fascinating worlds of <em>Machine Learning</em>, <mark>Data Mining</mark>, and <abbr title="Web Development using modern frameworks and technologies" class="tech-term">Web Development</abbr>. My journey in technology is driven by curiosity and a desire to solve real-world problems through innovative <abbr title="Artificial Intelligence and Machine Learning" class="tech-term">AI</abbr> solutions.</p>
+                    <p>With hands-on experience in <strong>data analytics</strong> and <em>predictive modeling</em>, I bring a unique blend of analytical thinking and technical expertise to every project I undertake.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2>Work Experience</h2>
+                <div class="experience-item slide-in" data-tooltip="Click for more details">
+                    <div class="job-header">
+                        <h3>Intern - Data Science & AI</h3>
+                        <div class="company-info">
+                            <span class="company">HMI Services</span>
+                            <span class="location">AP, India</span>
+                            <span class="duration">Jan 2023 - Mar 2023</span>
+                        </div>
+                    </div>
+                    <details class="job-details">
+                        <summary>View Responsibilities</summary>
+                        <ol class="responsibilities">
+                            <li data-tooltip="Analyzed business data to optimize processes and improve efficiency">Worked on data analytics and AI-based solutions for business optimization</li>
+                            <li data-tooltip="Built predictive models using Python libraries like Scikit-learn">Developed predictive models to improve decision-making using Python</li>
+                            <li data-tooltip="Learned data cleaning, visualization, and statistical analysis techniques">Gained hands-on experience in data preprocessing, visualization, and statistical modeling</li>
+                            <li data-tooltip="Created ML models for forecasting and pattern recognition">Developed and optimized Machine Learning models for predictive analytics using Python libraries like Scikit-learn and Pandas</li>
+                            <li data-tooltip="Created charts and graphs to communicate data insights effectively">Performed data preprocessing and visualization using Matplotlib and Seaborn to identify key insights</li>
+                            <li data-tooltip="Extracted and analyzed data from SQL databases for business intelligence">Worked with SQL databases to extract, clean, and analyze large datasets for business insights</li>
+                        </ol>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2>Education</h2>
+                <button id="sort-gpa" class="btn btn--secondary">Sort by GPA</button>
+                <div class="table-container">
+                    <table class="education-table" id="education-table">
+                        <thead>
+                            <tr>
+                                <th>Degree</th>
+                                <th>Institution</th>
+                                <th>Graduation</th>
+                                <th>GPA</th>
+                                <th>Achievements</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr data-gpa="3.6">
+                                <td>Master's in Computer Science and Engineering</td>
+                                <td>
+                                    <div class="institution-info">
+                                        <div class="institution-logo" data-tooltip="Long Island University">🎓</div>
+                                        <span>Long Island University</span>
+                                    </div>
+                                </td>
+                                <td>Dec 2025</td>
+                                <td>3.6</td>
+                                <td>-</td>
+                            </tr>
+                            <tr data-gpa="3.7">
+                                <td>Bachelor of Technology in Information Technology</td>
+                                <td>
+                                    <div class="institution-info">
+                                        <div class="institution-logo" data-tooltip="SRKR Engineering College">🏛️</div>
+                                        <span>SRKR Engineering College</span>
+                                    </div>
+                                </td>
+                                <td>Apr 2023</td>
+                                <td>3.7</td>
+                                <td>Regional Math Talent Hunt Winner</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-controls">
+                    <button id="skill-toggle" class="btn btn--outline">Show Advanced Skills</button>
+                </div>
+                <fieldset class="skills-fieldset">
+                    <legend>Technical Skills</legend>
+                    <div class="skills-container" id="skills-container">
+                        <!-- Skills will be populated by JavaScript -->
+                    </div>
+                </fieldset>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Python">Python</button>
+                    <button class="filter-btn" data-filter="Machine Learning">ML</button>
+                    <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+                </div>
+                <dl class="projects-grid">
+                    <div class="project-card flip-card" data-technologies="Python,Scikit-learn,Machine Learning">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <dt class="project-title">COVID-19 Future Forecasting Using Supervised ML Models</dt>
+                                <dd class="project-description">Developed models predicting newly infected cases, deaths, and recoveries using supervised ML algorithms</dd>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Technologies</h4>
+                                <p class="project-tech">Python, Scikit-learn, Linear Regression, Decision Trees, Random Forest</p>
+                                <p class="project-details">Implemented supervised ML algorithms for timeseries prediction. Evaluated model performance using MAE, RMSE, and R² score.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card flip-card" data-technologies="Python,Machine Learning,SVM">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <dt class="project-title">Fake Account Detection in Social Network Using ML</dt>
+                                <dd class="project-description">Developed a machine learning model to detect fake accounts in social networks by analyzing user behavior patterns</dd>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Technologies</h4>
+                                <p class="project-tech">Python, SVM, Decision Trees, Random Forest</p>
+                                <p class="project-details">Collected and processed real-world social media datasets, performing data cleaning and feature engineering to identify fraudulent accounts.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card flip-card" data-technologies="HTML,CSS,JavaScript">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <dt class="project-title">Data Analytics Dashboard</dt>
+                                <dd class="project-description">Interactive dashboard for data visualization and analytics</dd>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Technologies</h4>
+                                <p class="project-tech">HTML, CSS, JavaScript, Data Visualization</p>
+                                <p class="project-details">Created responsive dashboard with interactive charts and real-time data updates for comprehensive data analysis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section certifications-section">
+            <div class="container">
+                <h2>Certifications & Achievements</h2>
+                <dl class="certifications-list">
+                    <div class="certification-item featured">
+                        <dt class="certification-name">
+                            <span class="certification-badge pulse">DATA ANALYTICS WITH PYTHON</span>
+                        </dt>
+                        <dd class="certification-org">NPTEL</dd>
+                    </div>
+                    
+                    <div class="certification-item">
+                        <dt class="certification-name">Regional Math Talent Hunt Winner</dt>
+                        <dd class="certification-org">Academic Achievement</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests" class="section interests-section">
+            <div class="container">
+                <h2>Interests & Hobbies</h2>
+                <div class="interests-gallery">
+                    <figure class="interest-item" data-interest="machine-learning">
+                        <div class="interest-icon">🤖</div>
+                        <figcaption>Machine Learning</figcaption>
+                    </figure>
+                    <figure class="interest-item" data-interest="data-visualization">
+                        <div class="interest-icon">📊</div>
+                        <figcaption>Data Visualization</figcaption>
+                    </figure>
+                    <figure class="interest-item" data-interest="web-development">
+                        <div class="interest-icon">💻</div>
+                        <figcaption>Web Development</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Let's Connect!</p>
+            <div class="contact-info">
+                <p>Email: lakshmipravallika0829@gmail.com</p>
+                <p>Phone: +1(551)2671501</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <span class="arrow">↑</span>
+    </button>
+
+    <!-- Interest Modal -->
+    <div id="interest-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <!-- Tooltip -->
+    <div id="tooltip" class="tooltip hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
